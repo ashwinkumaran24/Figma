@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4F7FF"/>
+      <stop offset="1" stop-color="#EAF0FF"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="16" stdDeviation="22" flood-color="#1E3A8A" flood-opacity=".10"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1440" height="900" fill="url(#bg)"/>
+  <circle cx="1190" cy="120" r="190" fill="#DCE7FF" opacity=".55"/>
+  <circle cx="180" cy="780" r="230" fill="#E1EAFE" opacity=".7"/>
+
+  <!-- Header -->
+  <g id="header">
+    <rect x="100" y="44" width="42" height="42" rx="12" fill="#2563EB"/>
+    <path d="M112 57h18M112 65h18M112 73h12" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+    <text x="156" y="72" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="700" fill="#172033">Evently</text>
+    <text x="1110" y="70" font-family="Inter, Arial, sans-serif" font-size="15" fill="#64748B">Home</text>
+    <text x="1190" y="70" font-family="Inter, Arial, sans-serif" font-size="15" fill="#64748B">Events</text>
+    <rect x="1262" y="48" width="118" height="42" rx="10" fill="#FFFFFF" stroke="#DCE4F2"/>
+    <text x="1321" y="74" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="600" fill="#2563EB">Contact</text>
+  </g>
+
+  <!-- Left information panel -->
+  <g id="intro">
+    <rect x="112" y="232" width="5" height="38" rx="2.5" fill="#2563EB"/>
+    <text x="135" y="257" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="2" fill="#2563EB">YOUR NEXT EXPERIENCE STARTS HERE</text>
+    <text x="112" y="334" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="750" fill="#172033">Make room for</text>
+    <text x="112" y="397" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="750" fill="#2563EB">great ideas.</text>
+    <text x="112" y="449" font-family="Inter, Arial, sans-serif" font-size="18" fill="#64748B">Register for workshops, hackathons and</text>
+    <text x="112" y="478" font-family="Inter, Arial, sans-serif" font-size="18" fill="#64748B">technical events. Learn, connect and create.</text>
+    <g transform="translate(112 548)">
+      <circle cx="18" cy="18" r="18" fill="#DBEAFE"/>
+      <path d="M10 18l6 6 11-13" fill="none" stroke="#2563EB" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="50" y="24" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">Quick and easy registration</text>
+    </g>
+    <g transform="translate(112 600)">
+      <circle cx="18" cy="18" r="18" fill="#DBEAFE"/>
+      <path d="M18 8v11l7 4" fill="none" stroke="#2563EB" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="50" y="24" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="600" fill="#334155">Confirmation after submission</text>
+    </g>
+  </g>
+
+  <!-- Registration card -->
+  <g id="registration-card" filter="url(#shadow)">
+    <rect x="710" y="142" width="610" height="650" rx="24" fill="#FFFFFF"/>
+  </g>
+  <g id="form-content">
+    <text x="766" y="211" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.8" fill="#2563EB">SAVE YOUR SPOT</text>
+    <text x="766" y="258" font-family="Inter, Arial, sans-serif" font-size="32" font-weight="750" fill="#172033">Event registration</text>
+    <text x="766" y="289" font-family="Inter, Arial, sans-serif" font-size="15" fill="#64748B">Fill in your details to reserve your place.</text>
+
+    <text x="766" y="344" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="650" fill="#334155">Full name</text>
+    <rect x="766" y="359" width="498" height="52" rx="9" fill="#FFFFFF" stroke="#D8E0ED"/>
+    <text x="784" y="391" font-family="Inter, Arial, sans-serif" font-size="14" fill="#94A3B8">Enter your full name</text>
+
+    <text x="766" y="450" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="650" fill="#334155">Email address</text>
+    <rect x="766" y="465" width="498" height="52" rx="9" fill="#FFFFFF" stroke="#D8E0ED"/>
+    <text x="784" y="497" font-family="Inter, Arial, sans-serif" font-size="14" fill="#94A3B8">you@example.com</text>
+
+    <text x="766" y="556" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="650" fill="#334155">Phone number</text>
+    <rect x="766" y="571" width="498" height="52" rx="9" fill="#FFFFFF" stroke="#D8E0ED"/>
+    <text x="784" y="603" font-family="Inter, Arial, sans-serif" font-size="14" fill="#94A3B8">Enter your phone number</text>
+
+    <text x="766" y="662" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="650" fill="#334155">Choose an event</text>
+    <rect x="766" y="677" width="498" height="52" rx="9" fill="#FFFFFF" stroke="#D8E0ED"/>
+    <text x="784" y="709" font-family="Inter, Arial, sans-serif" font-size="14" fill="#64748B">Select an event</text>
+    <path d="M1236 698l7 7 7-7" fill="none" stroke="#64748B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="766" y="747" width="498" height="0" rx="10" fill="#2563EB"/>
+  </g>
+
+  <!-- Floating action strip below card -->
+  <g id="register-button">
+    <rect x="766" y="747" width="498" height="0" rx="10" fill="#2563EB"/>
+  </g>
+
+  <!-- Footer -->
+  <text x="720" y="858" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#94A3B8">© 2026 Evently · Learn something new. Meet someone great.</text>
+</svg>
